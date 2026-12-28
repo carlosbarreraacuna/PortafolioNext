@@ -37,7 +37,7 @@ const es = {
       ["Laravel, Next.js y PostgreSQL", "c"],
       ", servicios en Node.js y NestJS, APIs REST seguras, OAuth 2.0 e integraciones con Gmail y Google Calendar. He llevado ",
       ["modelos de IA", "b"],
-      " a aplicativos institucionales para clasificar, procesar y analizar documentos. Antes de escribir código hice soporte técnico y administré dominios, y se nota: me importa que el software sea estable, que los roles y permisos estén bien pensados y que quien lo usa no tenga que llamar a nadie. ",
+      " a aplicativos institucionales para clasificar, procesar y analizar documentos. Antes de escribir código hice soporte técnico y administré dominios. Me importa que el software sea estable, que los roles y permisos estén bien pensados y que quien lo usa no tenga que llamar a nadie. ",
       ["Más de 3 años", "c"],
       " y ",
       ["más de 10 plataformas", "b"],
@@ -46,8 +46,8 @@ const es = {
     close: "Cuéntame el tuyo.",
   },
   pictures: {
-    arch: { alt: "Carlos en 3D dibujando en una pizarra de vidrio la arquitectura de un sistema: API, Auth, PostgreSQL, Queue y Next.js", caption: "Primero el diagrama: API, autenticación, base de datos y colas antes de la primera línea de código." },
-    desk: { alt: "Carlos en 3D trabajando en dos monitores, uno con código y otro con un panel administrativo con tablas y gráficos", caption: "Después, el panel que usa el equipo todos los días." },
+    arch: { alt: "Carlos en 3D dibujando en una pizarra de vidrio la arquitectura de un sistema: API, Auth, PostgreSQL, Queue y Next.js" },
+    desk: { alt: "Carlos en 3D trabajando en dos monitores, uno con código y otro con un panel administrativo con tablas y gráficos", caption: "El panel que usa el equipo todos los días." },
     wave: { alt: "Carlos en 3D saludando con una mano y una taza de café en la otra" },
   },
   services: {
@@ -151,7 +151,7 @@ const en: Dict = {
       ["Laravel, Next.js and PostgreSQL", "c"],
       ", Node.js and NestJS services, secure REST APIs, OAuth 2.0 and Gmail and Google Calendar integrations. I have brought ",
       ["AI models", "b"],
-      " into institutional apps to classify, process and analyse documents. Before writing code I did IT support and ran domains, and it shows: I care that software is stable, that roles and permissions are well thought out and that the people using it never need to call anyone. ",
+      " into institutional apps to classify, process and analyse documents. Before writing code I did IT support and ran domains. I care that software is stable, that roles and permissions are well thought out and that the people using it never need to call anyone. ",
       ["Over 3 years", "c"],
       " and ",
       ["more than 10 platforms", "b"],
@@ -160,8 +160,8 @@ const en: Dict = {
     close: "Tell me yours.",
   },
   pictures: {
-    arch: { alt: "3D Carlos drawing a system architecture on a glass whiteboard: API, Auth, PostgreSQL, Queue and Next.js", caption: "The diagram comes first: API, authentication, database and queues before the first line of code." },
-    desk: { alt: "3D Carlos working on two monitors, one with code and one with an admin dashboard of tables and charts", caption: "Then the dashboard the team uses every day." },
+    arch: { alt: "3D Carlos drawing a system architecture on a glass whiteboard: API, Auth, PostgreSQL, Queue and Next.js" },
+    desk: { alt: "3D Carlos working on two monitors, one with code and one with an admin dashboard of tables and charts", caption: "The dashboard the team uses every day." },
     wave: { alt: "3D Carlos waving with one hand and holding a coffee mug in the other" },
   },
   services: {

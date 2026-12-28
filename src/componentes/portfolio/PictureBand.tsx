@@ -30,6 +30,7 @@ export function PictureBand({ scene }: { scene: keyof typeof SCENES }) {
           .timeline({ scrollTrigger: { trigger: root.current, start: "top bottom", end: "top 15%", scrub: 0.6 } })
           .fromTo(".band-frame", { scale: 0.84 }, { scale: 1, ease: "none" }, 0)
           .fromTo(".band-img", { scale: 1.18 }, { scale: 1, ease: "none" }, 0);
+        if (!("caption" in copy)) return;
         gsap.from(".band-caption", {
           autoAlpha: 0,
           y: 20,
@@ -55,7 +56,9 @@ export function PictureBand({ scene }: { scene: keyof typeof SCENES }) {
           className="band-img size-full object-cover object-[72%_50%] will-change-transform sm:object-center"
         />
       </div>
-      <figcaption className="band-caption px-5 pt-5 text-small text-muted md:px-8">{copy.caption}</figcaption>
+      {"caption" in copy && (
+        <figcaption className="band-caption px-5 pt-5 text-small text-muted md:px-8">{copy.caption}</figcaption>
+      )}
     </figure>
   );
 }
