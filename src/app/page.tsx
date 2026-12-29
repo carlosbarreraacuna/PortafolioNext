@@ -19,7 +19,6 @@ export default function Home() {
       <main>
         <Hero />
         <About />
-        <PictureBand scene="arch" />
         <Services />
         <Work />
         <PictureBand scene="desk" />

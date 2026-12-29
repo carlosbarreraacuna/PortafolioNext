@@ -45,12 +45,8 @@ const es = {
   },
   services: {
     head: ["Software que sostiene", "la operación"],
-    text: "Cuatro frentes que cubro solo o junto a tu equipo, desde el modelo de datos hasta el soporte al usuario final. Lo que entrego queda documentado y listo para crecer.",
+    text: "Cuatro frentes que cubro solo o con tu equipo. Todo queda documentado y listo para crecer.",
     cta: "Cuéntame tu proyecto",
-    stats: [
-      { num: "3+", lbl: "años construyendo plataformas empresariales" },
-      { num: "10+", lbl: "plataformas entregadas, de la base de datos a la interfaz" },
-    ],
     rows: [
       { t: "Desarrollo full stack", d: "Aplicaciones web de punta a punta: Laravel o NestJS en el backend, Next.js o React en el frontend y PostgreSQL bien indexado.", items: ["Laravel", "Next.js", "NestJS"] },
       { t: "Interfaces y experiencia", d: "Pantallas claras, accesibles y responsivas para gente que trabaja en ellas ocho horas al día.", items: ["Tailwind CSS", "ShadCN UI", "Accesibilidad"] },
@@ -90,7 +86,12 @@ const es = {
   stack: {
     head: ["Con qué", "construyo"],
     text: "Lo que uso a diario en producción, y lo que mantiene todo funcionando alrededor.",
-    tools: ["PHP", "JavaScript", "TypeScript", "SQL", "Laravel", "Next.js", "React", "Node.js", "NestJS", "Tailwind CSS", "PostgreSQL", "REST APIs", "OAuth 2.0", "Webhooks", "Gmail API", "Google Calendar", "Git", "GitHub", "GitLab", "Postman", "Microsoft 365"],
+    groups: [
+      { title: "Lenguajes", tools: ["PHP", "JavaScript", "TypeScript", "SQL"] },
+      { title: "Frameworks", tools: ["Laravel", "Next.js", "React", "Node.js", "NestJS", "Tailwind CSS"] },
+      { title: "Datos e integraciones", tools: ["PostgreSQL", "REST APIs", "OAuth 2.0", "Webhooks", "Gmail API", "Google Calendar"] },
+      { title: "Herramientas", tools: ["Git", "GitHub", "GitLab", "Postman", "Microsoft 365"] },
+    ],
   },
   contact: {
     head: "Construyamos algo",
@@ -154,12 +155,8 @@ const en: Dict = {
   },
   services: {
     head: ["Software that keeps", "the work running"],
-    text: "Four fronts I cover alone or alongside your team, from the data model to end-user support. What I deliver is documented and ready to grow.",
+    text: "Four fronts I cover alone or with your team. Everything is documented and ready to grow.",
     cta: "Tell me about your project",
-    stats: [
-      { num: "3+", lbl: "years building enterprise platforms" },
-      { num: "10+", lbl: "platforms delivered, from database to interface" },
-    ],
     rows: [
       { t: "Full stack development", d: "End-to-end web apps: Laravel or NestJS on the backend, Next.js or React on the frontend and well-indexed PostgreSQL.", items: ["Laravel", "Next.js", "NestJS"] },
       { t: "Interfaces and UX", d: "Clear, accessible, responsive screens for people who work in them eight hours a day.", items: ["Tailwind CSS", "ShadCN UI", "Accessibility"] },
@@ -199,7 +196,12 @@ const en: Dict = {
   stack: {
     head: ["What I", "build with"],
     text: "What I use in production every day, and what keeps everything running around it.",
-    tools: ["PHP", "JavaScript", "TypeScript", "SQL", "Laravel", "Next.js", "React", "Node.js", "NestJS", "Tailwind CSS", "PostgreSQL", "REST APIs", "OAuth 2.0", "Webhooks", "Gmail API", "Google Calendar", "Git", "GitHub", "GitLab", "Postman", "Microsoft 365"],
+    groups: [
+      { title: "Languages", tools: ["PHP", "JavaScript", "TypeScript", "SQL"] },
+      { title: "Frameworks", tools: ["Laravel", "Next.js", "React", "Node.js", "NestJS", "Tailwind CSS"] },
+      { title: "Data and integrations", tools: ["PostgreSQL", "REST APIs", "OAuth 2.0", "Webhooks", "Gmail API", "Google Calendar"] },
+      { title: "Tools", tools: ["Git", "GitHub", "GitLab", "Postman", "Microsoft 365"] },
+    ],
   },
   contact: {
     head: "Let's build something",

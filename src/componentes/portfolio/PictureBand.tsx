@@ -8,7 +8,6 @@ import { useI18n } from "./I18nProvider";
 // Escenas del personaje 3D generadas con Higgsfield (public/scenes). Van entre secciones de texto,
 // grandes y pocas, como respiro de la tipografia.
 const SCENES = {
-  arch: { src: "/scenes/arch.webp", w: 2000, h: 1116 },
   desk: { src: "/scenes/desk.webp", w: 2000, h: 1116 },
 } as const;
 

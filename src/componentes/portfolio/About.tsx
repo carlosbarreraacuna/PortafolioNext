@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import Image from "next/image";
 import { CON_MOVIMIENTO, gsap, useGSAP } from "@/lib/gsap";
 import { revealSection, scrollToId } from "@/lib/motion";
 import { useI18n } from "./I18nProvider";
@@ -25,20 +26,35 @@ export function About() {
 
   return (
     <section id="about" ref={root} className="scroll-mt-16 px-5 py-24 md:px-8 md:py-40">
-      <Head lines={t.about.head} className="text-heading text-ink" />
+      {/* Presentacion a la izquierda y la pizarra a la derecha; en pantallas angostas la imagen va debajo. */}
+      <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
+        <div>
+        <Head lines={t.about.head} className="text-heading text-ink" />
 
-      <p data-reveal className="mt-10 max-w-[34ch] text-lead font-semibold text-ink md:mt-14">
-        {t.about.intro}
-      </p>
+        <p data-reveal className="mt-10 max-w-[34ch] text-lead font-semibold text-ink md:mt-14">
+          {t.about.intro}
+        </p>
 
-      <dl data-reveal className="mt-10 flex flex-wrap gap-x-14 gap-y-6 md:mt-12">
-        {t.about.facts.map((f) => (
-          <div key={f.label} className="flex flex-col-reverse gap-1">
-            <dt className="text-small text-muted">{f.label}</dt>
-            <dd className="font-display text-heading tabular-nums text-accent-text">{f.value}</dd>
-          </div>
-        ))}
-      </dl>
+        <dl data-reveal className="mt-10 flex flex-wrap gap-x-14 gap-y-6 md:mt-12">
+          {t.about.facts.map((f) => (
+            <div key={f.label} className="flex flex-col-reverse gap-1">
+              <dt className="text-small text-muted">{f.label}</dt>
+              <dd className="font-display text-heading tabular-nums text-accent-text">{f.value}</dd>
+            </div>
+          ))}
+        </dl>
+        </div>
+        <div data-reveal>
+          <Image
+            src="/scenes/arch.webp"
+            alt={t.pictures.arch.alt}
+            width={2000}
+            height={1116}
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            className="h-auto w-full"
+          />
+        </div>
+      </div>
 
       <div className="mt-14 grid gap-x-10 md:mt-20 md:grid-cols-3">
         {t.about.blocks.map((b) => (
