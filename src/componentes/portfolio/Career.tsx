@@ -7,9 +7,9 @@ import { useI18n } from "./I18nProvider";
 import { Head } from "./Section";
 
 /**
- * Trayectoria como un programa a un solo tamano: cargo, empresa y periodo en columnas fijas, sin lineas;
- * los logros de cada puesto debajo, a tamano de lectura. La formacion es el segundo bloque, con su
- * encabezado en el color de acento.
+ * Trayectoria en dos columnas: periodo y empresa a la izquierda para ubicarse de un vistazo; cargo y
+ * logros en una sola columna de lectura a la derecha. Una linea separa cada puesto. La formacion es el
+ * segundo bloque y usa la misma rejilla.
  */
 export function Career() {
   const { t } = useI18n();
@@ -24,40 +24,46 @@ export function Career() {
     { scope: root },
   );
 
-  const row = "grid gap-1 text-lead lg:grid-cols-[3fr_2fr_1fr] lg:gap-6";
+  // Misma rejilla en trabajos y formacion: a la izquierda cuando y donde, a la derecha que.
+  const row = "grid border-t border-line md:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)] md:gap-x-10";
 
   return (
     <section id="career" ref={root} className="scroll-mt-16 px-5 pb-20 pt-24 md:px-8 md:pb-32 md:pt-40">
       <Head lines={t.career.head} className="text-heading text-ink" />
 
-      <ul className="mt-14 flex flex-col gap-14 md:mt-20">
+      <ol className="mt-12 md:mt-16">
         {t.career.jobs.map((j) => (
-          <li key={j.role + j.period} data-reveal className="flex flex-col gap-5">
-            <div className={row}>
-              <h3 className="font-semibold text-ink">{j.role}</h3>
-              <p className="text-ink">{j.org}</p>
-              <p className="tabular-nums text-muted lg:text-right">{j.period}</p>
+          <li key={j.role + j.period} data-reveal className={`${row} gap-y-4 py-10 md:py-12`}>
+            {/* En el DOM el cargo va primero; en pantalla el periodo y la empresa abren la fila. */}
+            <div className="md:col-start-2 md:row-start-1">
+              <h3 className="text-lead font-semibold text-ink">{j.role}</h3>
+              <ul className="mt-5 flex max-w-[68ch] list-disc flex-col gap-3 pl-5 text-body text-ink marker:text-accent-text">
+                {j.bullets.map((b) => (
+                  <li key={b} className="pl-1">
+                    {b}
+                  </li>
+                ))}
+              </ul>
             </div>
-            <ul className="grid gap-3 text-body text-ink md:grid-cols-3 md:gap-8">
-              {j.bullets.map((b) => (
-                <li key={b} className="max-w-[46ch]">
-                  {b}
-                </li>
-              ))}
-            </ul>
+            <div className="order-first md:col-start-1 md:row-start-1">
+              <p className="font-semibold tabular-nums text-accent-text">{j.period}</p>
+              <p className="mt-1 text-xl text-muted">{j.org}</p>
+            </div>
           </li>
         ))}
-      </ul>
+      </ol>
 
-      <h3 data-reveal className="mt-20 text-lead font-semibold text-accent-text md:mt-28">
+      <h3 data-reveal className="display-head mt-16 text-4xl text-ink md:mt-24">
         {t.career.eduHead}
       </h3>
-      <ul className="mt-5 flex flex-col gap-3">
+      <ul className="mt-6">
         {t.career.edu.map((e) => (
-          <li key={e.b} data-reveal className={row}>
-            <span className="text-ink">{e.b}</span>
-            <span className="text-muted">{e.s}</span>
-            <span className="tabular-nums text-muted lg:text-right">{e.y}</span>
+          <li key={e.b} data-reveal className={`${row} gap-y-1 py-4`}>
+            <span className="tabular-nums text-muted">{e.y}</span>
+            <p>
+              <span className="font-semibold text-ink">{e.b}</span>
+              <span className="block text-muted">{e.s}</span>
+            </p>
           </li>
         ))}
       </ul>

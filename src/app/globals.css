@@ -141,18 +141,6 @@
   transition: text-decoration-color 0.25s ease, text-underline-offset 0.25s ease;
 }
 .link-draw:hover, .link-draw:focus-visible { text-decoration-color: currentColor; text-underline-offset: 0.18em; }
-
-/* Resaltados del texto "Sobre mi": marcador plano en colores de la paleta */
-.mark {
-  padding: 0 0.12em;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-  color: var(--ink);
-}
-.mark-a { background: var(--accent); color: var(--on-accent); }
-.mark-b { background: var(--surface); }
-.mark-c { background: #ffd6c4; color: #0b1222; }
-[data-theme="dark"] .mark-c { background: #4a2a22; color: var(--ink); }
 }
 
 /* Enlace para saltar al contenido */

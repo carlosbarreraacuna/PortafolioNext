@@ -6,8 +6,10 @@ import { revealSection, scrollToId } from "@/lib/motion";
 import { useI18n } from "./I18nProvider";
 import { Head } from "./Section";
 
-const MARK = { a: "mark mark-a", b: "mark mark-b", c: "mark mark-c" } as const;
-
+/**
+ * Sobre mi para escanear: una frase de presentacion, dos cifras, tres bloques cortos con titulo y una
+ * sola accion. El naranja queda para las cifras y el boton.
+ */
 export function About() {
   const { t } = useI18n();
   const root = useRef<HTMLElement>(null);
@@ -15,17 +17,7 @@ export function About() {
   useGSAP(
     () => {
       const mm = gsap.matchMedia();
-      mm.add(CON_MOVIMIENTO, () => {
-        revealSection(root.current!);
-        // Los resaltados se encienden uno tras otro mientras se lee: marcan los datos que busca quien escanea.
-        gsap.from(".mark", {
-          opacity: 0.35,
-          duration: 0.6,
-          stagger: 0.12,
-          ease: "power2.out",
-          scrollTrigger: { trigger: ".about-story", start: "top 70%", once: true },
-        });
-      });
+      mm.add(CON_MOVIMIENTO, () => revealSection(root.current!));
       return () => mm.revert();
     },
     { scope: root },
@@ -35,27 +27,48 @@ export function About() {
     <section id="about" ref={root} className="scroll-mt-16 px-5 py-24 md:px-8 md:py-40">
       <Head lines={t.about.head} className="text-heading text-ink" />
 
-      <p data-reveal className="about-story mt-12 text-lead text-ink md:mt-16 lg:columns-2 lg:gap-14">
-        {t.about.story.map((part, i) =>
-          typeof part === "string" ? (
-            <span key={i}>{part}</span>
-          ) : (
-            <span key={i} className={MARK[part[1]]}>
-              {part[0]}
-            </span>
-          ),
-        )}{" "}
-        <a
-          href="#contact"
-          onClick={(e) => {
-            e.preventDefault();
-            scrollToId("contact");
-          }}
-          className="mark mark-a font-semibold underline decoration-2 underline-offset-4 transition-colors duration-200 hover:bg-ink hover:text-canvas"
-        >
-          {t.about.close}
-        </a>
+      <p data-reveal className="mt-10 max-w-[34ch] text-lead font-semibold text-ink md:mt-14">
+        {t.about.intro}
       </p>
+
+      <dl data-reveal className="mt-10 flex flex-wrap gap-x-14 gap-y-6 md:mt-12">
+        {t.about.facts.map((f) => (
+          <div key={f.label} className="flex flex-col-reverse gap-1">
+            <dt className="text-small text-muted">{f.label}</dt>
+            <dd className="font-display text-heading tabular-nums text-accent-text">{f.value}</dd>
+          </div>
+        ))}
+      </dl>
+
+      <div className="mt-14 grid gap-x-10 md:mt-20 md:grid-cols-3">
+        {t.about.blocks.map((b) => (
+          <div key={b.title} data-reveal className="border-t border-line py-8">
+            <h3 className="text-xl font-semibold text-ink">{b.title}</h3>
+            <p className="mt-3 max-w-[44ch] text-body text-muted">{b.text}</p>
+            {"tags" in b && (
+              <ul className="mt-5 flex flex-wrap gap-2">
+                {b.tags?.map((tag) => (
+                  <li key={tag} className="bg-surface px-3 py-1 text-small font-semibold text-ink">
+                    {tag}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        ))}
+      </div>
+
+      <a
+        data-reveal
+        href="#contact"
+        onClick={(e) => {
+          e.preventDefault();
+          scrollToId("contact");
+        }}
+        className="btn mt-6"
+      >
+        {t.about.close}
+      </a>
     </section>
   );
 }

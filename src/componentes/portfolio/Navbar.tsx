@@ -30,6 +30,8 @@ export function Navbar() {
         trigger: `#${id}`,
         start: "top 45%",
         end: "bottom 45%",
+        // Se miden despues del pin de Proyectos; si no, quedan corridas y marcan otra seccion.
+        refreshPriority: -1,
         onToggle: (self) => self.isActive && setActive(id),
       }),
     );
@@ -37,10 +39,13 @@ export function Navbar() {
       trigger: "#top",
       start: "top top",
       end: "bottom 64px",
-      onToggle: (self) => {
-        setOnHero(self.isActive);
-        if (self.isActive) setActive(null);
+      // Por posicion y no por isActive: un salto directo (ancla, recarga) no pasa por dentro del hero.
+      onLeave: () => setOnHero(false),
+      onEnterBack: () => {
+        setOnHero(true);
+        setActive(null);
       },
+      onRefresh: (self) => setOnHero(self.scroll() < self.end),
     });
 
     // Fuera del hero, la barra se esconde al bajar y vuelve al subir: deja leer sin perder la navegacion.

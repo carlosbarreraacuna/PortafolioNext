@@ -4,8 +4,6 @@
 export type Lang = "es" | "en";
 
 // Texto con resaltados: cada tramo es texto plano o [texto, color del marcador].
-export type Mark = "a" | "b" | "c";
-export type Rich = Array<string | [string, Mark]>;
 
 const es = {
   nav: { about: "Sobre mí", skills: "Servicios", work: "Proyectos", career: "Trayectoria", stack: "Stack", contact: "Contacto", cta: "Hablemos" },
@@ -28,22 +26,17 @@ const es = {
   },
   about: {
     head: ["Detrás del", "teclado"],
-    story: [
-      "Soy Carlos Barrera, ",
-      ["Ingeniero de Sistemas", "a"],
-      " en ",
-      ["Cartagena de Indias", "b"],
-      ". Desde 2022 diseño, construyo y mantengo plataformas web empresariales: gestión documental, mesas de ayuda, expedientes sancionatorios y sistemas universitarios que personas reales usan todos los días. Trabajo de punta a punta con ",
-      ["Laravel, Next.js y PostgreSQL", "c"],
-      ", servicios en Node.js y NestJS, APIs REST seguras, OAuth 2.0 e integraciones con Gmail y Google Calendar. He llevado ",
-      ["modelos de IA", "b"],
-      " a aplicativos institucionales para clasificar, procesar y analizar documentos. Antes de escribir código hice soporte técnico y administré dominios. Me importa que el software sea estable, que los roles y permisos estén bien pensados y que quien lo usa no tenga que llamar a nadie. ",
-      ["Más de 3 años", "c"],
-      " y ",
-      ["más de 10 plataformas", "b"],
-      " después, sigo buscando el siguiente problema.",
-    ] as Rich,
-    close: "Cuéntame el tuyo.",
+    intro: "Soy Carlos, Ingeniero de Sistemas en Cartagena de Indias. Construyo y mantengo plataformas web que la gente usa todos los días.",
+    facts: [
+      { value: "3+", label: "años de experiencia" },
+      { value: "10+", label: "plataformas" },
+    ],
+    blocks: [
+      { title: "Qué construyo", text: "Gestión documental, mesas de ayuda, expedientes sancionatorios y sistemas universitarios, con modelos de IA para clasificar y analizar documentos." },
+      { title: "Con qué trabajo", text: "De punta a punta, desde la base de datos hasta la interfaz.", tags: ["Laravel", "Next.js", "PostgreSQL", "Node.js", "NestJS", "APIs REST", "OAuth 2.0", "Gmail y Calendar"] },
+      { title: "Qué me importa", text: "Software estable, roles y permisos bien pensados y que nadie tenga que llamar para usarlo. Antes de programar hice soporte técnico y administré dominios." },
+    ],
+    close: "Cuéntame tu problema",
   },
   pictures: {
     arch: { alt: "Carlos en 3D dibujando en una pizarra de vidrio la arquitectura de un sistema: API, Auth, PostgreSQL, Queue y Next.js" },
@@ -142,22 +135,17 @@ const en: Dict = {
   },
   about: {
     head: ["Behind the", "keyboard"],
-    story: [
-      "I'm Carlos Barrera, a ",
-      ["Systems Engineer", "a"],
-      " in ",
-      ["Cartagena, Colombia", "b"],
-      ". Since 2022 I have designed, built and maintained enterprise web platforms: document management, help desks, disciplinary case files and university systems that real people use every day. I work end to end with ",
-      ["Laravel, Next.js and PostgreSQL", "c"],
-      ", Node.js and NestJS services, secure REST APIs, OAuth 2.0 and Gmail and Google Calendar integrations. I have brought ",
-      ["AI models", "b"],
-      " into institutional apps to classify, process and analyse documents. Before writing code I did IT support and ran domains. I care that software is stable, that roles and permissions are well thought out and that the people using it never need to call anyone. ",
-      ["Over 3 years", "c"],
-      " and ",
-      ["more than 10 platforms", "b"],
-      " later, I am still looking for the next problem.",
+    intro: "I'm Carlos, a Systems Engineer in Cartagena, Colombia. I build and maintain web platforms that people use every day.",
+    facts: [
+      { value: "3+", label: "years of experience" },
+      { value: "10+", label: "platforms" },
     ],
-    close: "Tell me yours.",
+    blocks: [
+      { title: "What I build", text: "Document management, help desks, disciplinary case files and university systems, with AI models to classify and analyse documents." },
+      { title: "What I use", text: "End to end, from the database to the interface.", tags: ["Laravel", "Next.js", "PostgreSQL", "Node.js", "NestJS", "REST APIs", "OAuth 2.0", "Gmail and Calendar"] },
+      { title: "What I care about", text: "Stable software, well-planned roles and permissions, and nobody needing to call for help to use it. Before coding I did IT support and ran domains." },
+    ],
+    close: "Tell me your problem",
   },
   pictures: {
     arch: { alt: "3D Carlos drawing a system architecture on a glass whiteboard: API, Auth, PostgreSQL, Queue and Next.js" },
