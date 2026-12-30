@@ -236,7 +236,7 @@ export const CONTACT = {
   email: "carlos.barreraacuna@gmail.com",
   phone: "+57 301 350 2893",
   phoneHref: "tel:+573013502893",
-  linkedin: "https://linkedin.com/in/carlos-barrera-acuna",
+  linkedin: "https://www.linkedin.com/in/carlosbarrera2/",
   github: "https://github.com/carlosbarreraacuna",
   instagram: "https://instagram.com",
 };
