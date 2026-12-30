@@ -37,3 +37,8 @@ next-env.d.ts
 
 # taste-skill: capturas y reportes del inspector
 /.taste-skill/
+
+# Variables de entorno: nunca al repositorio
+.env
+.env.*
+!.env.example
