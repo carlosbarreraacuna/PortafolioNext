@@ -26,7 +26,7 @@ export function About() {
 
   return (
     <section id="about" ref={root} className="scroll-mt-16 px-5 py-24 md:px-8 md:py-40">
-      {/* Presentacion a la izquierda y la pizarra a la derecha; en pantallas angostas la imagen va debajo. */}
+      {/* Presentacion a la izquierda y el escritorio a la derecha; en pantallas angostas la imagen va debajo. */}
       <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
         <div>
         <Head lines={t.about.head} className="text-heading text-ink" />
@@ -46,8 +46,8 @@ export function About() {
         </div>
         <div data-reveal>
           <Image
-            src="/scenes/arch.webp"
-            alt={t.pictures.arch.alt}
+            src="/scenes/desk.webp"
+            alt={t.pictures.desk.alt}
             width={2000}
             height={1116}
             sizes="(min-width: 1024px) 50vw, 100vw"

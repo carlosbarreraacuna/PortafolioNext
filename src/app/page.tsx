@@ -4,7 +4,6 @@ import { Contact } from "@/componentes/portfolio/Contact";
 import { Footer } from "@/componentes/portfolio/Footer";
 import { Hero } from "@/componentes/portfolio/Hero";
 import { Navbar } from "@/componentes/portfolio/Navbar";
-import { PictureBand } from "@/componentes/portfolio/PictureBand";
 import { Services } from "@/componentes/portfolio/Services";
 import { Stack } from "@/componentes/portfolio/Stack";
 import { Work } from "@/componentes/portfolio/Work";
@@ -21,7 +20,6 @@ export default function Home() {
         <About />
         <Services />
         <Work />
-        <PictureBand scene="desk" />
         <Career />
         <Stack />
         <Contact />
