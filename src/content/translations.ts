@@ -97,12 +97,14 @@ const es = {
   contact: {
     head: "Construyamos algo",
     lead: "Cuéntame qué necesitas construir, mantener o mejorar.",
-    formHead: "O escríbeme aquí",
+    formHead: "Escríbeme un mensaje",
+    copy: "Copiar correo",
+    copied: "Correo copiado",
     phone: "Teléfono",
     basedValue: "Cartagena de Indias, Colombia",
     hoursValue: "GMT-5, lunes a viernes",
     form: {
-      name: "Nombre", lastName: "Apellido", email: "Correo", phone: "Teléfono", message: "Mensaje",
+      name: "Nombre", email: "Correo", phone: "Teléfono (opcional)", message: "Mensaje",
       send: "Enviar mensaje", sending: "Enviando",
       success: "Mensaje enviado. Te respondo pronto.",
       error: "No se pudo enviar el mensaje. Inténtalo de nuevo.",
@@ -208,12 +210,14 @@ const en: Dict = {
   contact: {
     head: "Let's build something",
     lead: "Tell me what you need to build, maintain or improve.",
-    formHead: "Or write to me here",
+    formHead: "Send me a message",
+    copy: "Copy email",
+    copied: "Email copied",
     phone: "Phone",
     basedValue: "Cartagena de Indias, Colombia",
     hoursValue: "GMT-5, Monday to Friday",
     form: {
-      name: "First name", lastName: "Last name", email: "Email", phone: "Phone", message: "Message",
+      name: "Name", email: "Email", phone: "Phone (optional)", message: "Message",
       send: "Send message", sending: "Sending",
       success: "Message sent. I'll reply soon.",
       error: "The message could not be sent. Please try again.",
@@ -233,7 +237,7 @@ export const CONTACT = {
   phone: "+57 301 350 2893",
   phoneHref: "tel:+573013502893",
   linkedin: "https://linkedin.com/in/carlos-barrera-acuna",
-  github: "https://github.com/cbarrerac",
+  github: "https://github.com/carlosbarreraacuna",
   instagram: "https://instagram.com",
 };
 
