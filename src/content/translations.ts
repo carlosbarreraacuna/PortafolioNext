@@ -50,7 +50,7 @@ const es = {
     rows: [
       { t: "Desarrollo full stack", d: "Aplicaciones web de punta a punta: Laravel o NestJS en el backend, Next.js o React en el frontend y PostgreSQL bien indexado.", items: ["Laravel", "Next.js", "NestJS"] },
       { t: "Interfaces y experiencia", d: "Pantallas claras, accesibles y responsivas para gente que trabaja en ellas ocho horas al día.", items: ["Tailwind CSS", "ShadCN UI", "Accesibilidad"] },
-      { t: "Integraciones e IA", d: "Gmail y Google Calendar, OAuth 2.0, webhooks y modelos de IA que clasifican y analizan documentos.", items: ["OAuth 2.0", "Gmail API", "Flujos IA"] },
+      { t: "Integraciones e IA", d: "Asistentes con IA, clasificación de documentos y chat conectado a tus datos, además de Gmail, Google Calendar, OAuth 2.0 y webhooks.", items: ["Claude y Gemini", "OAuth 2.0", "Gmail API"] },
       { t: "Soporte y operación TI", d: "Soporte a usuarios, gestión de accesos, escalamiento de incidentes y monitoreo para que todo siga en pie.", items: ["Help Desk", "Microsoft 365", "Monitoreo"] },
     ],
   },
@@ -67,7 +67,7 @@ const es = {
     head: ["Dónde he", "trabajado"],
     jobs: [
       { role: "Desarrollador Full Stack y Soporte TI", org: "FUNDATICS", period: "2025 a 2026",
-        bullets: ["Sistema de gestión documental, Help Desk y portales administrativos con Laravel y Next.js.", "Servicios backend en Node.js y NestJS para integraciones y APIs REST institucionales.", "Gmail y Google Calendar integrados a tickets y agenda; roles y permisos en todas las plataformas."] },
+        bullets: ["Sistema de gestión documental, Help Desk y portales administrativos con Laravel y Next.js.", "Servicios backend en Node.js y NestJS para integraciones y APIs REST institucionales.", "Gmail y Google Calendar integrados a tickets y agenda; roles y permisos en todas las plataformas.", "Asistentes con IA que clasifican tickets, sugieren respuestas y resumen casos en el Help Desk.", "Clasificación de expedientes en PDF y chat con acceso a datos del sistema, con control de uso y costos."] },
       { role: "Desarrollador Full Stack", org: "Tecnológico Comfenalco", period: "2023 a 2024",
         bullets: ["Sistema de Atención Psicológica y Software para Prácticas Universitarias.", "Optimización de consultas PostgreSQL y validaciones en backend y frontend.", "Roles y permisos con Spatie para controlar el acceso por función."] },
       { role: "Auxiliar de Sistemas", org: "ETEC S.A.", period: "2022 a 2023",
@@ -90,6 +90,7 @@ const es = {
       { title: "Lenguajes", tools: ["PHP", "JavaScript", "TypeScript", "SQL"] },
       { title: "Frameworks", tools: ["Laravel", "Next.js", "React", "Node.js", "NestJS", "Tailwind CSS"] },
       { title: "Datos e integraciones", tools: ["PostgreSQL", "REST APIs", "OAuth 2.0", "Webhooks", "Gmail API", "Google Calendar"] },
+      { title: "Inteligencia artificial", tools: ["Claude API", "Gemini", "Vertex AI", "Groq (Llama)", "Function calling", "Python", "FastAPI"] },
       { title: "Herramientas", tools: ["Git", "GitHub", "GitLab", "Postman", "Microsoft 365"] },
     ],
   },
@@ -160,7 +161,7 @@ const en: Dict = {
     rows: [
       { t: "Full stack development", d: "End-to-end web apps: Laravel or NestJS on the backend, Next.js or React on the frontend and well-indexed PostgreSQL.", items: ["Laravel", "Next.js", "NestJS"] },
       { t: "Interfaces and UX", d: "Clear, accessible, responsive screens for people who work in them eight hours a day.", items: ["Tailwind CSS", "ShadCN UI", "Accessibility"] },
-      { t: "Integrations and AI", d: "Gmail and Google Calendar, OAuth 2.0, webhooks and AI models that classify and analyse documents.", items: ["OAuth 2.0", "Gmail API", "AI workflows"] },
+      { t: "Integrations and AI", d: "AI assistants, document classification and chat connected to your data, plus Gmail, Google Calendar, OAuth 2.0 and webhooks.", items: ["Claude and Gemini", "OAuth 2.0", "Gmail API"] },
       { t: "IT support and operations", d: "User support, access management, incident escalation and monitoring to keep everything up.", items: ["Help Desk", "Microsoft 365", "Monitoring"] },
     ],
   },
@@ -177,7 +178,7 @@ const en: Dict = {
     head: ["Where I've", "worked"],
     jobs: [
       { role: "Full Stack Developer and IT Support", org: "FUNDATICS", period: "2025 to 2026",
-        bullets: ["Document management system, Help Desk and admin portals with Laravel and Next.js.", "Node.js and NestJS backend services for integrations and institutional REST APIs.", "Gmail and Google Calendar wired into tickets and scheduling; roles and permissions everywhere."] },
+        bullets: ["Document management system, Help Desk and admin portals with Laravel and Next.js.", "Node.js and NestJS backend services for integrations and institutional REST APIs.", "Gmail and Google Calendar wired into tickets and scheduling; roles and permissions everywhere.", "AI assistants that classify tickets, suggest replies and summarise cases in the Help Desk.", "PDF case file classification and a chat with access to system data, with usage and cost controls."] },
       { role: "Full Stack Developer", org: "Tecnológico Comfenalco", period: "2023 to 2024",
         bullets: ["Psychological Care System and University Practices Software.", "PostgreSQL query optimization and validations on backend and frontend.", "Roles and permissions with Spatie for function-based access."] },
       { role: "Systems Assistant", org: "ETEC S.A.", period: "2022 to 2023",
@@ -200,6 +201,7 @@ const en: Dict = {
       { title: "Languages", tools: ["PHP", "JavaScript", "TypeScript", "SQL"] },
       { title: "Frameworks", tools: ["Laravel", "Next.js", "React", "Node.js", "NestJS", "Tailwind CSS"] },
       { title: "Data and integrations", tools: ["PostgreSQL", "REST APIs", "OAuth 2.0", "Webhooks", "Gmail API", "Google Calendar"] },
+      { title: "Artificial intelligence", tools: ["Claude API", "Gemini", "Vertex AI", "Groq (Llama)", "Function calling", "Python", "FastAPI"] },
       { title: "Tools", tools: ["Git", "GitHub", "GitLab", "Postman", "Microsoft 365"] },
     ],
   },
